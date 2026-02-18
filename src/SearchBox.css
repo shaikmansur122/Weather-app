@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Full Screen Background */
+.AppContainer {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url("https://images.unsplash.com/photo-1502082553048-f009c37129b9");
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+/* Dark overlay for better readability */
+.AppContainer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(3px);
+}
+
+/* Moving Clouds Layer */
+.Clouds {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 200%;
+    height: 100%;
+    background-image: url("https://pngimg.com/uploads/cloud/cloud_PNG27.png");
+    background-repeat: repeat-x;
+    background-size: contain;
+    opacity: 0.3;
+    animation: moveClouds 60s linear infinite;
+    pointer-events: none;
+}
+
+/* Cloud animation */
+@keyframes moveClouds {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Main Card */
+.MainCard {
+    position: relative;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+    width: 420px;
+    color: white;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.AppTitle {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.SearchForm {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
