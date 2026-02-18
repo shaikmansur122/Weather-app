@@ -1,16 +1,43 @@
-# React + Vite
+# 🌦 Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Weather Application built using **React + Vite + Material UI**.  
+It fetches real-time weather data from the OpenWeather API and displays it in a clean glassmorphism UI with animated background.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
+#https://weather-app-seven-peach-33.vercel.app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
+- 🔍 Search weather by city
+- 🌡 Real-time temperature (°C)
+- 💧 Humidity & Feels-like temperature
+- 📉 Min / Max temperature
+- 🌤 Dynamic weather icons
+- 🌌 Full-screen background with animated clouds
+- 🎨 Professional modern UI
+- ⚡ Fast performance with Vite
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Tech Stack
+- React
+- Vite
+- Material UI
+- OpenWeather API
+- CSS3 (Animations)
+- Vercel (Deployment)
+
+---
+
+## 🔐 Environment Setup
+
+Create a `.env` file in the root directory:
+
+git clone https://github.com/yourusername/weather-app.git
+cd weather-app
+npm install
+npm run dev
+This is: sk mansur
